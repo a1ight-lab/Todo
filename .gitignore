@@ -1,2 +1,9 @@
 .worktrees/
 brainstorm-window-behavior.html
+node_modules/
+dist/
+target/
+src-tauri/target/
+server/node_modules/
+server/.data/
+.superpowers/
