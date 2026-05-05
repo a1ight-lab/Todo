@@ -8,6 +8,8 @@
 
 **Tech Stack:** Tauri 2, React, TypeScript, Vite, Rust, SQLite through `tauri-plugin-sql`, Vitest, Playwright, Node HTTP sync service, `tsx`.
 
+**Completion Status:** Implemented and verified on 2026-05-05. See `docs/handoff.md` for the current state and known gaps. Two implementation details differ from the original plan: Playwright specs are excluded from Vitest via `vite.config.ts` and run through `playwright.config.ts`; the Rust Tauri command accepts opacity but does not call `set_opacity`, because the current `tauri::Window` API used in this project does not expose that method.
+
 ---
 
 ## File Structure

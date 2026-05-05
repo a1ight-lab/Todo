@@ -45,7 +45,7 @@ The app also provides an optional floating window mode. Floating mode is never e
 
 - Always on top: on or off.
 - Auto-hide on focus loss: on or off.
-- Opacity.
+- Opacity preference. The first compiled scaffold keeps this setting in the TypeScript window controller, but the Rust Tauri command does not apply native opacity because the current `tauri::Window` API used here does not expose `set_opacity`.
 
 This keeps the default experience from repeating the Microsoft To Do issue while still supporting users who want a lightweight persistent task view.
 
@@ -117,7 +117,7 @@ Wraps Tauri window APIs for:
 - Floating mode.
 - Always-on-top setting.
 - Focus-loss hiding.
-- Opacity.
+- Opacity preference at the UI/controller level; native opacity application remains a follow-up unless a supported Tauri/window-vibrancy path is added.
 - Tray restore behavior.
 
 ### LocalStore
