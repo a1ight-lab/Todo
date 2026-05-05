@@ -1,0 +1,7 @@
+export type EntityPrefix = "list" | "task" | "step";
+
+export function createId(prefix: EntityPrefix): string {
+  const random = crypto.getRandomValues(new Uint8Array(12));
+  const suffix = Array.from(random, (byte) => byte.toString(16).padStart(2, "0")).join("");
+  return `${prefix}_${suffix}`;
+}
