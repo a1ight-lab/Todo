@@ -37,6 +37,7 @@ cmd /c '"C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\
 - Sync client is not wired into the desktop UI.
 - Rust window command does not apply opacity natively. It accepts the setting, but only size and always-on-top are applied.
 - The sync service is suitable for personal development use, not public multi-user hosting.
+- `npm install` reported 5 moderate audit findings on 2026-05-05. Do not run `npm audit fix --force` blindly; review dependency impact before changing versions.
 
 ## Recommended Next Step
 
