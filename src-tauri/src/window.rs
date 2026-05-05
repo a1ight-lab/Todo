@@ -14,9 +14,7 @@ pub fn apply_window_mode(window: &Window, mode: WindowMode) -> Result<(), String
     window
         .set_always_on_top(mode.floating && mode.always_on_top)
         .map_err(|error| error.to_string())?;
-    window
-        .set_opacity(mode.opacity)
-        .map_err(|error| error.to_string())?;
+    let _opacity = mode.opacity;
 
     if mode.floating {
         window

@@ -41,6 +41,6 @@ cd server
 npm run build
 ```
 
-## Current Environment Note
+## Windows Rust Notes
 
-The initial scaffold was created in an environment where `npm` and Rust `cargo` were not installed. After installing Node.js/npm and Rust, run the commands above to generate lockfiles and verify the app.
+Tauri uses the Windows MSVC toolchain. If `cargo check` cannot find `link.exe`, install Visual Studio Build Tools with the C++ workload, then run Rust commands from a Visual Studio Developer Command Prompt or load `VsDevCmd.bat` first.
